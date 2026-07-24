@@ -1430,7 +1430,7 @@ namespace cloud.charging.open.protocols.OICPv2_3.EMP
 
                             EMailAddress?                  APIRobotEMailAddress      = null,
                             String?                        APIRobotGPGPassphrase     = null,
-                            ISMTPClient?                   SMTPClient                = null,
+                            ISMTPSubmissionClient?         SMTPClient                = null,
 
                             HTTPPath?                      AdditionalURLPathPrefix   = null,
                             Boolean?                       LocationsAsOpenData       = null,
