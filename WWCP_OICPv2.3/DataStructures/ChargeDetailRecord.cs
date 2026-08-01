@@ -198,7 +198,7 @@ namespace cloud.charging.open.protocols.OICPv2_3
                                   Operator_Id?                       HubOperatorId                    = null,
                                   Provider_Id?                       HubProviderId                    = null,
 
-                                  JObject?                           CustomData                       = null,
+                                  CustomDataNew?                     CustomData                       = null,
                                   UserDefinedDictionary?             InternalData                     = null,
                                   DateTimeOffset?                    LastUpdate                       = null)
 
@@ -1348,7 +1348,7 @@ namespace cloud.charging.open.protocols.OICPv2_3
                            Operator_Id?                       HubOperatorId                    = null,
                            Provider_Id?                       HubProviderId                    = null,
 
-                           JObject?                           CustomData                       = null,
+                           CustomDataNew?                     CustomData                       = null,
                            UserDefinedDictionary?             InternalData                     = null)
 
                 : base(CustomData,

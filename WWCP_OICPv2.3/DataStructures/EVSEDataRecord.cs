@@ -357,7 +357,7 @@ namespace cloud.charging.open.protocols.OICPv2_3
                               Operator_Id?                      HubOperatorId                      = null,
                               ClearingHouse_Id?                 ClearingHouseId                    = null,
 
-                              JObject?                          CustomData                         = null,
+                              CustomDataNew?                    CustomData                         = null,
                               UserDefinedDictionary?            InternalData                       = null)
 
             : base(CustomData,
@@ -2038,7 +2038,7 @@ namespace cloud.charging.open.protocols.OICPv2_3
                            Operator_Id?                       HubOperatorId                      = null,
                            ClearingHouse_Id?                  ClearingHouseId                    = null,
 
-                           JObject?                           CustomData                         = null,
+                           CustomDataNew?                     CustomData                         = null,
                            UserDefinedDictionary?             InternalData                       = null)
 
                 : base(CustomData,

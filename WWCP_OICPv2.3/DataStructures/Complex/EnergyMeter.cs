@@ -184,7 +184,7 @@ namespace cloud.charging.open.protocols.OICPv2_3
                            IEnumerable<TransparencySoftwareStatus>?  TransparencySoftwares       = null,
                            I18NString?                               Description                 = null,
 
-                           JObject?                                  CustomData                  = null,
+                           CustomDataNew?                            CustomData                  = null,
                            UserDefinedDictionary?                    InternalData                = null,
                            DateTimeOffset?                           LastUpdate                  = null)
 
