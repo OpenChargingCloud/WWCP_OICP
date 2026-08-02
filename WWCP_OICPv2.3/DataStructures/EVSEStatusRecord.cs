@@ -205,7 +205,7 @@ namespace cloud.charging.open.protocols.OICPv2_3
                 EVSEStatusRecord = new EVSEStatusRecord(
                                        EVSEId,
                                        EVSEStatus,
-                                       customData
+                                       null//customData
                                    );
 
 

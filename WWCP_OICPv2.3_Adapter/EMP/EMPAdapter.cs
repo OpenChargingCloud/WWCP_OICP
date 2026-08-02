@@ -2067,7 +2067,7 @@ namespace cloud.charging.open.protocols.OICPv2_3.EMP
                                               WWCP.ChargingSession_Id?      SessionId,               // = null,
                                               WWCP.EMobilityProvider_Id?    ProviderId,              // = null,
                                               WWCP.RemoteAuthentication?    RemoteAuthentication,    // = null,
-                                              JObject?                      AdditionalSessionInfos,  // = null,
+                                              CustomDataNew?                AdditionalSessionInfos,  // = null,
                                               WWCP.Auth_Path?               AuthenticationPath,      // = null,
                                               WWCP.ICSORoamingProvider?     CSORoamingProvider,
 
@@ -2339,7 +2339,7 @@ namespace cloud.charging.open.protocols.OICPv2_3.EMP
                                              WWCP.ReservationHandling?   ReservationHandling,   // = null,
                                              WWCP.EMobilityProvider_Id?  ProviderId,            // = null,
                                              WWCP.RemoteAuthentication?  RemoteAuthentication,  // = null,
-                                             JObject?                    AdditionalSessionInfos,
+                                             CustomDataNew?              AdditionalSessionInfos,
                                              WWCP.Auth_Path?             AuthenticationPath,    // = null,
                                              WWCP.ICSORoamingProvider?   CSORoamingProvider,
 

@@ -364,9 +364,9 @@ namespace cloud.charging.open.protocols.OICPv2_3
                                          PricingDefaultReferenceUnit,
                                          PricingProductDataRecords,
 
-                                         OperatorName,
+                                         OperatorName
 
-                                         customData
+                                         //customData
 
                                      );
 
@@ -450,9 +450,7 @@ namespace cloud.charging.open.protocols.OICPv2_3
 
                    OperatorName?.              CloneString(),
 
-                   CustomData   is not null
-                       ? JObject.Parse(CustomData.ToJSONString())
-                       : null
+                   CustomData
 
                );
 

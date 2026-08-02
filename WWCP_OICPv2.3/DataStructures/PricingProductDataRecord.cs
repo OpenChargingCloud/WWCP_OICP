@@ -382,9 +382,9 @@ namespace cloud.charging.open.protocols.OICPv2_3
                                                IsValid24hours,
                                                ProductAvailabilityTimes,
 
-                                               AdditionalReferences,
+                                               AdditionalReferences
 
-                                               customData
+                                               //customData
 
                                            );
 
@@ -467,9 +467,7 @@ namespace cloud.charging.open.protocols.OICPv2_3
 
                    AdditionalReferences?.   Select(additionalReference     => additionalReference.    Clone()),
 
-                   CustomData is not null
-                       ? JObject.Parse(CustomData.ToJSONString())
-                       : null
+                   CustomData
 
                );
 

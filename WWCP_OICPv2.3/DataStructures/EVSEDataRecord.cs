@@ -1226,9 +1226,9 @@ namespace cloud.charging.open.protocols.OICPv2_3
                                      GeoChargingPointEntrance,
                                      OpeningTimes,
                                      HubOperatorId,
-                                     ClearingHouseId,
+                                     ClearingHouseId
 
-                                     customData
+                                     //customData
 
                                  );
 
@@ -1441,9 +1441,7 @@ namespace cloud.charging.open.protocols.OICPv2_3
                    HubOperatorId?.                   Clone(),
                    ClearingHouseId?.                 Clone(),
 
-                   CustomData           is not null
-                       ? JObject.Parse(CustomData.ToJSONString())
-                       : null
+                   CustomData
 
                );
 

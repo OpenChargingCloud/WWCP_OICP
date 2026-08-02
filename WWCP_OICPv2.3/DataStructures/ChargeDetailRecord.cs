@@ -684,7 +684,7 @@ namespace cloud.charging.open.protocols.OICPv2_3
                                          HubOperatorId,
                                          HubProviderId,
 
-                                         customData
+                                         null//customData
 
                                      );
 
@@ -826,9 +826,7 @@ namespace cloud.charging.open.protocols.OICPv2_3
                    HubOperatorId?.                 Clone(),
                    HubProviderId?.                 Clone(),
 
-                   CustomData is not null
-                       ? JObject.Parse(CustomData.ToJSONString())
-                       : null
+                   CustomData
 
                );
 
