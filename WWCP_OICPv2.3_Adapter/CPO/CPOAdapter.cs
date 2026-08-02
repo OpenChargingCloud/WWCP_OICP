@@ -1657,7 +1657,7 @@ namespace cloud.charging.open.protocols.OICPv2_3.CPO
             AddEVSE(WWCP.IEVSE              EVSE,
                     WWCP.TransmissionTypes  TransmissionType    = WWCP.TransmissionTypes.Enqueue,
 
-                    DateTimeOffset?         Timestamp           = null,
+                    DateTimeOffset?         RequestTimestamp    = null,
                     EventTracking_Id?       EventTrackingId     = null,
                     TimeSpan?               RequestTimeout      = null,
                     User_Id?                CurrentUserId       = null,
@@ -1728,7 +1728,7 @@ namespace cloud.charging.open.protocols.OICPv2_3.CPO
                                    ActionTypes.Insert,
                                    null,
 
-                                   Timestamp,
+                                   RequestTimestamp,
                                    EventTrackingId,
                                    RequestTimeout,
                                    CancellationToken
@@ -1767,7 +1767,7 @@ namespace cloud.charging.open.protocols.OICPv2_3.CPO
             AddEVSEIfNotExists(WWCP.IEVSE              EVSE,
                                WWCP.TransmissionTypes  TransmissionType    = WWCP.TransmissionTypes.Enqueue,
 
-                               DateTimeOffset?         Timestamp           = null,
+                               DateTimeOffset?         RequestTimestamp    = null,
                                EventTracking_Id?       EventTrackingId     = null,
                                TimeSpan?               RequestTimeout      = null,
                                User_Id?                CurrentUserId       = null,
@@ -1838,7 +1838,7 @@ namespace cloud.charging.open.protocols.OICPv2_3.CPO
                                    ActionTypes.Insert,
                                    null,
 
-                                   Timestamp,
+                                   RequestTimestamp,
                                    EventTrackingId,
                                    RequestTimeout,
                                    CancellationToken
@@ -1877,7 +1877,7 @@ namespace cloud.charging.open.protocols.OICPv2_3.CPO
             AddOrUpdateEVSE(WWCP.IEVSE              EVSE,
                             WWCP.TransmissionTypes  TransmissionType    = WWCP.TransmissionTypes.Enqueue,
 
-                            DateTimeOffset?         Timestamp           = null,
+                            DateTimeOffset?         RequestTimestamp    = null,
                             EventTracking_Id?       EventTrackingId     = null,
                             TimeSpan?               RequestTimeout      = null,
                             User_Id?                CurrentUserId       = null,
@@ -1948,7 +1948,7 @@ namespace cloud.charging.open.protocols.OICPv2_3.CPO
                                    ActionTypes.FullLoad,
                                    null,
 
-                                   Timestamp,
+                                   RequestTimestamp,
                                    EventTrackingId,
                                    RequestTimeout,
                                    CancellationToken
@@ -1996,7 +1996,7 @@ namespace cloud.charging.open.protocols.OICPv2_3.CPO
                        Context?                DataSource          = null,
                        WWCP.TransmissionTypes  TransmissionType    = WWCP.TransmissionTypes.Enqueue,
 
-                       DateTimeOffset?         Timestamp           = null,
+                       DateTimeOffset?         RequestTimestamp    = null,
                        EventTracking_Id?       EventTrackingId     = null,
                        TimeSpan?               RequestTimeout      = null,
                        User_Id?                CurrentUserId       = null,
@@ -2082,7 +2082,7 @@ namespace cloud.charging.open.protocols.OICPv2_3.CPO
                                    ActionTypes.Update,
                                    null,
 
-                                   Timestamp,
+                                   RequestTimestamp,
                                    EventTrackingId,
                                    RequestTimeout,
                                    CancellationToken
@@ -2121,7 +2121,7 @@ namespace cloud.charging.open.protocols.OICPv2_3.CPO
             DeleteEVSE(WWCP.IEVSE              EVSE,
                        WWCP.TransmissionTypes  TransmissionType    = WWCP.TransmissionTypes.Enqueue,
 
-                       DateTimeOffset?         Timestamp           = null,
+                       DateTimeOffset?         RequestTimestamp    = null,
                        EventTracking_Id?       EventTrackingId     = null,
                        TimeSpan?               RequestTimeout      = null,
                        User_Id?                CurrentUserId       = null,
@@ -2191,7 +2191,7 @@ namespace cloud.charging.open.protocols.OICPv2_3.CPO
                                    ActionTypes.Delete,
                                    null,
 
-                                   Timestamp,
+                                   RequestTimestamp,
                                    EventTrackingId,
                                    RequestTimeout,
                                    CancellationToken
@@ -2231,7 +2231,7 @@ namespace cloud.charging.open.protocols.OICPv2_3.CPO
             AddEVSEs(IEnumerable<WWCP.IEVSE>  EVSEs,
                      WWCP.TransmissionTypes   TransmissionType    = WWCP.TransmissionTypes.Enqueue,
 
-                     DateTimeOffset?          Timestamp           = null,
+                     DateTimeOffset?          RequestTimestamp    = null,
                      EventTracking_Id?        EventTrackingId     = null,
                      TimeSpan?                RequestTimeout      = null,
                      User_Id?                 CurrentUserId       = null,
@@ -2341,7 +2341,7 @@ namespace cloud.charging.open.protocols.OICPv2_3.CPO
                                    ActionTypes.Insert,
                                    null,
 
-                                   Timestamp,
+                                   RequestTimestamp,
                                    EventTrackingId,
                                    RequestTimeout,
                                    CancellationToken
@@ -2392,7 +2392,7 @@ namespace cloud.charging.open.protocols.OICPv2_3.CPO
             AddEVSEsIfNotExist(IEnumerable<WWCP.IEVSE>  EVSEs,
                                WWCP.TransmissionTypes   TransmissionType    = WWCP.TransmissionTypes.Enqueue,
 
-                               DateTimeOffset?          Timestamp           = null,
+                               DateTimeOffset?          RequestTimestamp    = null,
                                EventTracking_Id?        EventTrackingId     = null,
                                TimeSpan?                RequestTimeout      = null,
                                User_Id?                 CurrentUserId       = null,
@@ -2502,7 +2502,7 @@ namespace cloud.charging.open.protocols.OICPv2_3.CPO
                                    ActionTypes.Insert,
                                    null,
 
-                                   Timestamp,
+                                   RequestTimestamp,
                                    EventTrackingId,
                                    RequestTimeout,
                                    CancellationToken
@@ -2553,7 +2553,7 @@ namespace cloud.charging.open.protocols.OICPv2_3.CPO
             AddOrUpdateEVSEs(IEnumerable<WWCP.IEVSE>  EVSEs,
                              WWCP.TransmissionTypes   TransmissionType    = WWCP.TransmissionTypes.Enqueue,
 
-                             DateTimeOffset?          Timestamp           = null,
+                             DateTimeOffset?          RequestTimestamp    = null,
                              EventTracking_Id?        EventTrackingId     = null,
                              TimeSpan?                RequestTimeout      = null,
                              User_Id?                 CurrentUserId       = null,
@@ -2663,7 +2663,7 @@ namespace cloud.charging.open.protocols.OICPv2_3.CPO
                                    ActionTypes.Update, // Will act like an "Upsert"!
                                    null,
 
-                                   Timestamp,
+                                   RequestTimestamp,
                                    EventTrackingId,
                                    RequestTimeout,
                                    CancellationToken
@@ -2714,7 +2714,7 @@ namespace cloud.charging.open.protocols.OICPv2_3.CPO
             UpdateEVSEs(IEnumerable<WWCP.IEVSE>  EVSEs,
                         WWCP.TransmissionTypes   TransmissionType    = WWCP.TransmissionTypes.Enqueue,
 
-                        DateTimeOffset?          Timestamp           = null,
+                        DateTimeOffset?          RequestTimestamp    = null,
                         EventTracking_Id?        EventTrackingId     = null,
                         TimeSpan?                RequestTimeout      = null,
                         User_Id?                 CurrentUserId       = null,
@@ -2824,7 +2824,7 @@ namespace cloud.charging.open.protocols.OICPv2_3.CPO
                                    ActionTypes.Update,
                                    null,
 
-                                   Timestamp,
+                                   RequestTimestamp,
                                    EventTrackingId,
                                    RequestTimeout,
                                    CancellationToken
@@ -2875,7 +2875,7 @@ namespace cloud.charging.open.protocols.OICPv2_3.CPO
             ReplaceEVSEs(IEnumerable<WWCP.IEVSE>  EVSEs,
                          WWCP.TransmissionTypes   TransmissionType    = WWCP.TransmissionTypes.Enqueue,
 
-                         DateTimeOffset?          Timestamp           = null,
+                         DateTimeOffset?          RequestTimestamp    = null,
                          EventTracking_Id?        EventTrackingId     = null,
                          TimeSpan?                RequestTimeout      = null,
                          User_Id?                 CurrentUserId       = null,
@@ -2985,7 +2985,7 @@ namespace cloud.charging.open.protocols.OICPv2_3.CPO
                                    ActionTypes.FullLoad,
                                    null,
 
-                                   Timestamp,
+                                   RequestTimestamp,
                                    EventTrackingId,
                                    RequestTimeout,
                                    CancellationToken
@@ -3036,7 +3036,7 @@ namespace cloud.charging.open.protocols.OICPv2_3.CPO
             DeleteEVSEs(IEnumerable<WWCP.IEVSE>  EVSEs,
                         WWCP.TransmissionTypes   TransmissionType    = WWCP.TransmissionTypes.Enqueue,
 
-                        DateTimeOffset?          Timestamp           = null,
+                        DateTimeOffset?          RequestTimestamp    = null,
                         EventTracking_Id?        EventTrackingId     = null,
                         TimeSpan?                RequestTimeout      = null,
                         User_Id?                 CurrentUserId       = null,
@@ -3146,7 +3146,7 @@ namespace cloud.charging.open.protocols.OICPv2_3.CPO
                                    ActionTypes.Delete,
                                    null,
 
-                                   Timestamp,
+                                   RequestTimestamp,
                                    EventTrackingId,
                                    RequestTimeout,
                                    CancellationToken
@@ -3198,7 +3198,7 @@ namespace cloud.charging.open.protocols.OICPv2_3.CPO
             UpdateEVSEStatus(IEnumerable<WWCP.EVSEStatusUpdate>  EVSEStatusUpdates,
                              WWCP.TransmissionTypes              TransmissionType    = WWCP.TransmissionTypes.Enqueue,
 
-                             DateTimeOffset?                     Timestamp           = null,
+                             DateTimeOffset?                     RequestTimestamp    = null,
                              EventTracking_Id?                   EventTrackingId     = null,
                              TimeSpan?                           RequestTimeout      = null,
                              User_Id?                            CurrentUserId       = null,
@@ -3306,7 +3306,7 @@ namespace cloud.charging.open.protocols.OICPv2_3.CPO
                              ActionTypes.Update,
                              null,
 
-                             Timestamp,
+                             RequestTimestamp,
                              EventTrackingId,
                              RequestTimeout,
                              CancellationToken
@@ -4304,20 +4304,20 @@ namespace cloud.charging.open.protocols.OICPv2_3.CPO
                 {
 
                     // Copy 'EVSEs to add', remove originals...
-                    evsesToAddQueueCopy                      = new HashSet<WWCP.IEVSE>                (evsesToAddQueue);
+                    evsesToAddQueueCopy                      = [.. evsesToAddQueue];
                     evsesToAddQueue.Clear();
 
                     // Copy 'EVSEs to update', remove originals...
-                    evsesToUpdateQueueCopy                   = new HashSet<WWCP.IEVSE>                (evsesToUpdateQueue);
+                    evsesToUpdateQueueCopy                   = [.. evsesToUpdateQueue];
                     evsesToUpdateQueue.Clear();
 
                     // Copy 'EVSE status changes', remove originals...
-                    evseStatusChangesDelayedQueueCopy        = new List<WWCP.EVSEStatusUpdate>        (evseStatusChangesDelayedQueue);
+                    evseStatusChangesDelayedQueueCopy        = [.. evseStatusChangesDelayedQueue];
                     evseStatusChangesDelayedQueueCopy.AddRange(evsesToAddQueueCopy.SafeSelect(evse => new WWCP.EVSEStatusUpdate(evse.Id, evse.Status, evse.Status)));
                     evseStatusChangesDelayedQueue.Clear();
 
                     // Copy 'EVSEs to remove', remove originals...
-                    evsesToRemoveQueueCopy                   = new HashSet<WWCP.IEVSE>                (evsesToRemoveQueue);
+                    evsesToRemoveQueueCopy                   = [.. evsesToRemoveQueue];
                     evsesToRemoveQueue.Clear();
 
                     // Copy EVSE property updates
@@ -4345,7 +4345,7 @@ namespace cloud.charging.open.protocols.OICPv2_3.CPO
                 while (e.InnerException is not null)
                     e = e.InnerException;
 
-                DebugX.LogT(GetType().Name + ".DataAndStatusLock '" + Id + "' led to an exception: " + e.Message + Environment.NewLine + e.StackTrace);
+                DebugX.LogT($"{GetType().Name}.DataAndStatusLock '{Id}' led to an exception: {e.Message}{Environment.NewLine}{e.StackTrace}");
 
                 //OnWWCPEMPAdapterException?.Invoke(Timestamp.Now,
                 //                                  this,
