@@ -67,7 +67,7 @@ namespace cloud.charging.open.protocols.OICPv2_3.EMP
         /// <summary>
         /// The virtual HTTP hostname to connect to.
         /// </summary>
-        URLHost?                                                    IHTTPClient_Base.VirtualHostname
+        HTTPHostname?                                               IHTTPClient_Base.VirtualHostname
             => EMPClient.VirtualHostname;
 
         /// <summary>
