@@ -1390,7 +1390,8 @@ namespace cloud.charging.open.protocols.OICPv2_3.WebAPI
 
             HTTPBaseAPI.MapJSONEventSource(
                 DebugLog,
-                URLPathPrefix + DebugLogId.ToString()
+                URLPathPrefix + DebugLogId.ToString(),
+                RequireAuthentication:  true
             );
 
         }
